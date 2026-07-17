@@ -147,4 +147,4 @@ MIT — see [LICENSE](LICENSE) for details.
 
 ## Author
 
-Built by Victorino Rondain III as a data science capstone project.
+Built by Victorino Rondain III as an AI and Machine Learning capstone project.
