@@ -1,0 +1,16 @@
+.git
+.github
+notebooks/
+data/
+reports/
+docs/
+tests/
+*.ipynb
+*.csv
+__pycache__/
+*.pyc
+.pytest_cache/
+mlruns/
+.venv/
+venv/
+*.egg-info/

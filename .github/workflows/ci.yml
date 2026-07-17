@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies (API + Streamlit + test tools)
+        run: |
+          pip install -r requirements-api.txt
+          pip install -r requirements-streamlit.txt
+          pip install ruff==0.9.6 pytest==8.3.5 httpx==0.28.1
+
+      - name: Lint (ruff)
+        run: ruff check app/ tests/ streamlit_app.py scripts/
+
+      - name: Run tests
+        run: pytest tests/ -v

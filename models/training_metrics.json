@@ -1,0 +1,21 @@
+{
+  "best_model": "XGBoost (Tuned)",
+  "selection_metric": "F1",
+  "validation_set_size": 17282,
+  "training_set_size": 69124,
+  "n_pca_components": 33,
+  "all_models": {
+    "Logistic Regression": {"Accuracy": 0.802511, "Precision": 0.717932, "Recall": 0.47081, "F1": 0.568684, "AUC": 0.821853},
+    "Decision Tree": {"Accuracy": 0.748119, "Precision": 0.543648, "Recall": 0.555137, "F1": 0.549332, "AUC": 0.689201},
+    "Random Forest": {"Accuracy": 0.799965, "Precision": 0.684843, "Recall": 0.51245, "F1": 0.586236, "AUC": 0.82297},
+    "XGBoost (Untuned)": {"Accuracy": 0.808703, "Precision": 0.700517, "Recall": 0.538397, "F1": 0.60885, "AUC": 0.841287},
+    "XGBoost (Tuned)": {"Accuracy": 0.81391, "Precision": 0.712537, "Recall": 0.548232, "F1": 0.619678, "AUC": 0.85013}
+  },
+  "hyperparameters": {
+    "subsample": 0.8,
+    "n_estimators": 300,
+    "max_depth": 9,
+    "learning_rate": 0.05,
+    "colsample_bytree": 0.7
+  }
+}

@@ -1,0 +1,12 @@
+# Dependencies for running streamlit_app.py locally (not used by Docker,
+# which only runs the FastAPI service — see requirements-api.txt for that).
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+xgboost==3.3.0
+joblib==1.5.3
+category_encoders==2.8.1
+streamlit==1.59.2
+shap==0.52.0
+requests==2.33.1
+Pillow==12.1.1

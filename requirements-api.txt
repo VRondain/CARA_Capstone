@@ -1,0 +1,13 @@
+# Runtime dependencies for the FastAPI service ONLY (used by Dockerfile).
+# For the Streamlit app, use requirements-streamlit.txt instead — it needs
+# additional packages (shap, requests, Pillow) that would otherwise bloat
+# this image unnecessarily, since the Docker container only runs the API.
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+xgboost==3.3.0
+joblib==1.5.3
+category_encoders==2.8.1
+fastapi==0.139.0
+uvicorn[standard]==0.51.0
+pydantic==2.13.4

@@ -1,0 +1,2 @@
+LeadTime,ArrivalDateYear,ArrivalDateMonth,ArrivalDateWeekNumber,ArrivalDateDayOfMonth,StaysInWeekendNights,StaysInWeekNights,Adults,Children,Babies,Meal,Country,MarketSegment,DistributionChannel,IsRepeatedGuest,PreviousCancellations,PreviousBookingsNotCanceled,ReservedRoomType,AssignedRoomType,BookingChanges,DepositType,Agent,Company,DaysInWaitingList,CustomerType,ADR,RequiredCarParkingSpaces,TotalOfSpecialRequests,HotelType
+0,2016,November,46,8,0,1,1,0.0,0,BB,Unknown,Direct,Direct,0,0,0,A,G,0,No Deposit,0.0,0.0,0,Transient,41.0,1,0,Resort Hotel

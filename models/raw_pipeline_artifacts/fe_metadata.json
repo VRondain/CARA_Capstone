@@ -1,0 +1,55 @@
+{
+  "leakage_cols": [
+    "ReservationStatus",
+    "ReservationStatusDate"
+  ],
+  "low_cardinality_cols": [
+    "HotelType",
+    "DepositType",
+    "MarketSegment",
+    "Meal",
+    "DistributionChannel",
+    "CustomerType",
+    "ReservedRoomType",
+    "AssignedRoomType",
+    "ArrivalDateMonth",
+    "LeadTimeBin",
+    "ADRBin"
+  ],
+  "high_cardinality_cols": [
+    "Country",
+    "Agent",
+    "Company"
+  ],
+  "columns_to_scale": [
+    "LeadTime",
+    "ADR",
+    "TotalGuests",
+    "BookingChanges",
+    "TotalPreviousBookings",
+    "PastCancellationRate",
+    "TotalOfSpecialRequests"
+  ],
+  "leadtime_bins": [
+    -1,
+    7,
+    90,
+    Infinity
+  ],
+  "leadtime_labels": [
+    "ShortNotice",
+    "Standard",
+    "LongTerm"
+  ],
+  "adr_bins": [
+    -1,
+    50,
+    150,
+    Infinity
+  ],
+  "adr_labels": [
+    "Budget",
+    "MidRange",
+    "Premium"
+  ]
+}

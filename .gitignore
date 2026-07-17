@@ -1,0 +1,31 @@
+# --- Data ---
+# Raw (H1.csv/H2.csv) and processed/intermediate CSVs are intentionally
+# committed — required as part of the capstone deliverable, and convenient
+# for anyone cloning the repo to run the notebooks without separately
+# sourcing the dataset.
+
+# --- Model artifacts (kept — needed for deployment) ---
+# models/best_model.pkl and models/*.joblib are intentionally NOT ignored;
+# the deployed API depends on them being present in the repo.
+
+# --- MLflow local tracking store ---
+mlruns/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
